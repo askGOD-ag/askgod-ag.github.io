@@ -104,27 +104,6 @@ nav a[aria-current="page"]::after {
 
 /* End of Navigation Styling */
 
-/* Beginning of mobile and tablet navigation bar */
-
-@media (max-width: 768px) {
-    header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 1rem 0.8rem;
-    }
-    .logo img {
-        height: 10rem;
-        width: auto;
-    }
-    nav ul {
-        font-size: 12px;
-        padding: 0;
-    }
-}
-
-/* End of mobile and tablet navigation bar */
-
 /* Beginning of footer styling */
 footer {
     display: flex;
@@ -161,3 +140,61 @@ footer a:hover{
 }
 
 /* End of footer styling */
+
+/* Beginning of mobile and tablet navigation bar and footer */
+
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0.8rem;
+    }
+    .logo img {
+        height: 8rem;
+        width: auto;
+    }
+    nav ul {
+        font-size: 12px;
+        padding: 0;
+    }
+
+    footer {
+    display: flex;
+    background-color: var(--bubble-slate);
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    padding: 0.5rem 2rem;
+    gap: 10px;
+    }
+
+    footer p{
+        color: var(--text-light);
+        font-weight: 400;
+    }
+
+    footer ul {
+        display: flex;
+        list-style: none;
+        gap: 1.5rem;
+        margin: 0;
+        padding: 0rem 0rem;
+    }
+
+    footer a {
+        position: relative;
+        display: inline-block;
+        text-decoration: none;
+        color: var(--accent-gold);
+        transition: transform 0.3s ease;
+    }
+
+    footer svg{
+        width: 70px;
+        height: 70px;
+    }
+
+}
+
+/* End of mobile and tablet navigation bar and footer */
