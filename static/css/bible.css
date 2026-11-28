@@ -1,0 +1,134 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    margin: 0;
+    background-color: var(--bg-cream);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+}
+
+main {
+    flex: 1 0 auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+/* Beginning of styling for search bar */
+
+.verse-search-form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+  margin: 1.25rem auto 1.75rem;
+  padding: 5px 6px 5px 18px;
+  background-color: #FAF8F5;
+  border: 1px solid #DCD4C8;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(74, 59, 44, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.verse-search-form:focus-within {
+  border-color: #9A846C;
+  box-shadow: 0 4px 12px rgba(74, 59, 44, 0.08);
+}
+
+.verse-search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #3D3024;
+}
+
+.verse-search-input::placeholder {
+  color: #9C8E7E;
+}
+
+.verse-search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  margin-right: 8px;
+  cursor: pointer;
+  background-color: #9C8E7E;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'/%3E%3Cline x1='6' y1='6' x2='18' y2='18'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'/%3E%3Cline x1='6' y1='6' x2='18' y2='18'/%3E%3C/svg%3E");
+  transition: background-color 0.2s ease;
+}
+
+.verse-search-input::-webkit-search-cancel-button:hover {
+  background-color: #634E39;
+}
+
+.verse-search-btn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 999px;
+  background-color: #7D644B;
+  color: #FAF8F5;
+  font-family: inherit;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.verse-search-btn:hover {
+  background-color: #634E39;
+}
+
+.verse-search-btn:active {
+  transform: scale(0.98);
+}
+
+/* End of styling for verse search bar
+
+/* Beginning styling for bible verses card */
+
+#bible-verses {
+    background-image: url("/static/img/scroll.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+    linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+    mask-composite: intersect;
+    overflow: hidden;
+    margin: 1rem auto;
+    width: 60%;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bible-verses-card {
+    margin: 0 auto;
+    width: 50%;
+    padding-bottom: 2.5rem;
+    height: 200px;
+    overflow: auto;
+}
+
+.bible-verses-card::-webkit-scrollbar {
+  display: none;
+}
+
+.bible-verses-card h1 {
+    color: var(--accent-terracotta);
+}
+.bible-verses-card p {
+    color: var(--bubble-slate);
+}
+
+/* End Styling for Bible verses card */
