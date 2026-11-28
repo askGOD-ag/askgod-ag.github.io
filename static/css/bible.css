@@ -132,3 +132,62 @@ main {
 }
 
 /* End Styling for Bible verses card */
+
+/* Beginning of styling for Bible App in mobile view */
+
+@media (max-width: 768px) {
+  #bible-verses {
+    position: relative;
+    isolation: isolate;
+    width: 94%;
+    max-width: 420px;
+    min-height: 300px;
+    margin: 1rem auto;
+    padding: 1.5rem 2.25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  #bible-verses::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: url("/static/img/scroll.jpeg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .bible-verses-card {
+    flex: 0 1 240px;
+    width: 240px;
+    max-width: 100%;
+    max-height: 130px;
+    padding: 0.25rem 0.5rem 1.25rem;
+    margin: 0 auto;
+    overflow-y: auto;
+    text-align: center;
+  }
+
+  .bible-verses-card::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bible-verses-card h1 {
+    font-size: 1.15rem;
+    line-height: 1.15;
+    margin: 0 0 0.35rem;
+    color: var(--accent-terracotta);
+  }
+
+  .bible-verses-card p {
+    font-size: 0.85rem;
+    line-height: 1.35;
+    margin: 0;
+    color: var(--bubble-slate);
+  }
+}
+/* End of styling for Bible App in mobile view
