@@ -1,0 +1,163 @@
+/* Box Sizing Model */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Margin Control */
+* {
+    margin: 0;
+}
+
+/* Form Control Fonts */
+input, textarea, button, select{
+    font: inherit;
+}
+
+/* Overflow Control */
+img, picture, svg, video, canvas {
+    display: block;
+    max-width: 100%;
+}
+
+html,
+body{
+    overflow-x: clip;
+}
+
+/* Site Variables */
+:root {
+    --bg-cream: #F3EFEA;
+    --bubble-slate: #3C4850;
+    --text-light: #F4F1EC;
+    --accent-gold: #C49A2B;
+    --accent-terracotta: #B3745B;
+    --font-sans: system-ui, -apple-system, sans-serif;
+}
+
+/* Beginning of Navigation Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0rem 2rem;
+}
+
+.logo, .logo img {
+    display: block;
+}
+
+.logo img{
+    height: 20rem;
+    width: auto;
+}
+
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+    font-size: 25px;
+    margin: 0;
+    padding: 0rem 10rem;
+}
+
+nav a{
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    font-weight: 500;
+    opacity: 0.78;
+    transition: opacity 0.25s ease;
+    text-decoration: none;
+    color: var(--bubble-slate);
+    padding-bottom: 2px;
+
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 2.5px;
+    background-color: var(--bubble-slate);
+    transform: translateX(-50%);
+    transition: width 0.28s cubic-bezier(0.22,1,0.36,1);
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav a.active,
+nav a[aria-current="page"] {
+    opacity: 1;
+}
+
+nav a:hover::after,
+nav a:focus-visible::after,
+nav a.active::after,
+nav a[aria-current="page"]::after {
+    width: 100%;
+}
+
+
+/* End of Navigation Styling */
+
+/* Beginning of mobile and tablet navigation bar */
+
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0.8rem;
+    }
+    .logo img {
+        height: 10rem;
+        width: auto;
+    }
+    nav ul {
+        font-size: 12px;
+        padding: 0;
+    }
+}
+
+/* End of mobile and tablet navigation bar */
+
+/* Beginning of footer styling */
+footer {
+    display: flex;
+    background-color: var(--bubble-slate);
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    padding: 1rem 2rem;
+}
+
+footer p{
+    color: var(--text-light);
+    font-weight: 400;
+}
+
+footer ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0rem 10rem;
+}
+
+footer a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: var(--accent-gold);
+    transition: transform 0.3s ease;
+}
+
+footer a:hover{
+    transform: translateY(-18%);
+}
+
+/* End of footer styling */
