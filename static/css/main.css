@@ -194,6 +194,10 @@ footer a:hover{
         width: 120px;
         height: 120px;
     }
+    footer a:hover{
+    transform: translateY(0%);
+}
+
 
 }
 

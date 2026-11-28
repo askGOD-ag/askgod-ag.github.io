@@ -11,3 +11,122 @@ body {
 main {
     flex: 1 0 auto;
 }
+
+/* Main layout: intro on top, mission & vision side-by-side below */
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+#abt-intro {
+  flex: 1 1 100%;
+  filter: drop-shadow(0 10px 22px rgba(55, 45, 35, 0.08));
+}
+
+#abt-mission,
+#abt-vision {
+  flex: 1 1 320px;
+  display: flex;
+  filter: drop-shadow(0 10px 22px rgba(55, 45, 35, 0.08));
+}
+
+/* Shared wavy / curly card styling */
+.abt-intro-desc,
+.abt-mis-desc,
+.about-vis-desc {
+  position: relative;
+  width: 100%;
+  background: rgba(255, 252, 246, 0.92);
+  transition: transform 0.25s ease;
+}
+
+.abt-intro-desc:hover,
+.abt-mis-desc:hover,
+.about-vis-desc:hover {
+  transform: translateY(-3px);
+}
+
+/* Top Intro Curly Cloud Card */
+.abt-intro-desc {
+  padding: 3rem 3.25rem;
+  -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 320' preserveAspectRatio='none'><path d='M55,45 C140,5 260,65 380,30 C500,-5 620,60 750,25 C860,-5 960,30 975,90 C995,165 985,235 955,275 C910,325 790,285 660,305 C520,325 400,275 260,305 C140,325 45,295 25,235 C5,175 10,80 55,45 Z' fill='black'/></svg>");
+  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 320' preserveAspectRatio='none'><path d='M55,45 C140,5 260,65 380,30 C500,-5 620,60 750,25 C860,-5 960,30 975,90 C995,165 985,235 955,275 C910,325 790,285 660,305 C520,325 400,275 260,305 C140,325 45,295 25,235 C5,175 10,80 55,45 Z' fill='black'/></svg>");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.abt-intro-desc h1 {
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  line-height: 1.3;
+  margin: 0 0 0.85rem;
+  color: #24201c;
+}
+
+.abt-intro-desc p {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  margin: 0;
+  color: var(--bubble-slate, #3a3f45);
+}
+
+.abt-intro-desc em {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--accent-terracotta, #b85d3b);
+}
+
+/* Mission Curly Speech-Bubble Card (with bottom-right tail) */
+.abt-mis-desc {
+  padding: 2.75rem 2.75rem 3.25rem;
+  -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 280' preserveAspectRatio='none'><path d='M45,42 C115,5 210,55 310,22 C395,-5 465,25 478,85 C492,150 480,205 450,232 C462,252 478,268 492,274 C462,274 432,262 414,246 C340,270 230,235 135,258 C55,275 18,235 15,170 C12,110 15,62 45,42 Z' fill='black'/></svg>");
+  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 280' preserveAspectRatio='none'><path d='M45,42 C115,5 210,55 310,22 C395,-5 465,25 478,85 C492,150 480,205 450,232 C462,252 478,268 492,274 C462,274 432,262 414,246 C340,270 230,235 135,258 C55,275 18,235 15,170 C12,110 15,62 45,42 Z' fill='black'/></svg>");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+/* Vision Curly Speech-Bubble Card (with bottom-left tail) */
+.about-vis-desc {
+  padding: 2.75rem 2.75rem 3.25rem;
+  -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 280' preserveAspectRatio='none'><path d='M455,42 C385,5 290,55 190,22 C105,-5 35,25 22,85 C8,150 20,205 50,232 C38,252 22,268 8,274 C38,274 68,262 86,246 C160,270 270,235 365,258 C445,275 482,235 485,170 C488,110 485,62 455,42 Z' fill='black'/></svg>");
+  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 280' preserveAspectRatio='none'><path d='M455,42 C385,5 290,55 190,22 C105,-5 35,25 22,85 C8,150 20,205 50,232 C38,252 22,268 8,274 C38,274 68,262 86,246 C160,270 270,235 365,258 C445,275 482,235 485,170 C488,110 485,62 455,42 Z' fill='black'/></svg>");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+
+.abt-mis-desc h1,
+.about-vis-desc h1 {
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: 0 0 0.6rem;
+  color: var(--accent-terracotta, #b85d3b);
+}
+
+.abt-mis-desc p,
+.about-vis-desc p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--bubble-slate, #3a3f45);
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  main {
+    padding: 1.25rem 1rem 2.5rem;
+    gap: 1.5rem;
+  }
+
+  .abt-intro-desc {
+    padding: 2.4rem 1.75rem;
+  }
+
+  .abt-mis-desc,
+  .about-vis-desc {
+    padding: 2.25rem 1.75rem 2.75rem;
+  }
+}
